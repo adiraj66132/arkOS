@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/28469649/README.md)
 # ArkOS
 
 **ArkOS** is a minimal, educational x86-32-bit (i686) bare-metal operating system written from scratch in C and NASM assembly. It boots via GRUB using the Multiboot specification and runs directly on hardware or in an emulator like QEMU — no libc, no standard library, no external dependencies.
